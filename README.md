@@ -98,14 +98,17 @@ Automated Cloud Security Misconfiguration Detection and Risk Assessment Tool.
 
 ---
 
+
 ## 🏆 CTF Achievements
 
 | Competition | Achievement |
-|---|---|
-| SunshineCTF | Top 13 / 10,153 |
-| CSSCTF – Return of Nexus | 23 / 2,066 |
-| Null Origin CTF 2026 | Solo – HelixNet |
-| BrunnerCTF | 319 / 2,065 |
+|---|---:|
+| Black Hat India 2026 Official CTF | Rank #82 |
+| SunshineCTF | Rank #13 |
+| CSSCTF – Return of Nexus | Rank #23 |
+| Null Origin CTF 2026 | Solo Participant |
+| BrunnerCTF | Rank #319 |
+
 
 **Team:** GH0$T$H3LL
 
