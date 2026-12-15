@@ -40,7 +40,8 @@ Application Security | Ethical Hacking | CTF Player
 
 ## `./technical_skills.sh`
 
-### Programming & Scripting
+### 💻 Programming & Scripting
+
 ![Python](https://img.shields.io/badge/Python-00FF41?style=flat-square&logo=python&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-00FF41?style=flat-square&logo=openjdk&logoColor=black)
 ![C](https://img.shields.io/badge/C-00FF41?style=flat-square&logo=c&logoColor=black)
@@ -48,22 +49,25 @@ Application Security | Ethical Hacking | CTF Player
 ![SQL](https://img.shields.io/badge/SQL-00FF41?style=flat-square&logo=mysql&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-00FF41?style=flat-square&logo=gnubash&logoColor=black)
 
-### Security Tools
+### 🔐 Security Tools
+
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-00E5FF?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square)
-![MobSF](https://img.shields.io/badge/MobSF-00FF41?style=flat-square&logoColor=black)
+![MobSF](https://img.shields.io/badge/MobSF-00FF41?style=flat-square)
 ![Frida](https://img.shields.io/badge/Frida-00E5FF?style=flat-square)
 
-### Digital Forensics & DFIR
+### 🕵️ Digital Forensics & DFIR
+
 ![Autopsy](https://img.shields.io/badge/Autopsy-00FF41?style=flat-square)
 ![Volatility](https://img.shields.io/badge/Volatility-00E5FF?style=flat-square)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white)
 
-### Cloud & Development
+### ☁️ Cloud & Development
+
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -74,7 +78,8 @@ Application Security | Ethical Hacking | CTF Player
 
 ## `ls ./featured_projects`
 
-### 01. AegisTrace
+### 01. 🔗 AegisTrace
+
 **Adaptive Smart Contract Vulnerability Analysis and Blockchain Security Intelligence Platform**
 
 - Automated Solidity smart contract security analysis.
@@ -84,7 +89,8 @@ Application Security | Ethical Hacking | CTF Player
 
 [![Repository](https://img.shields.io/badge/VIEW_PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Bittu95233/AegisTrace)
 
-### 02. VulnLab-Pentest
+### 02. 🛡️ VulnLab-Pentest
+
 **Multi-Layer Penetration Testing Laboratory**
 
 - Web, API, Android, network and AWS security testing.
@@ -94,7 +100,8 @@ Application Security | Ethical Hacking | CTF Player
 
 [![Repository](https://img.shields.io/badge/VIEW_PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Bittu95233/vulnlab-pentest)
 
-### 03. IR-Timeline
+### 03. 🔍 IR-Timeline
+
 **Incident Triage and Timeline Reconstruction Tool**
 
 - Windows and Linux log timeline reconstruction.
@@ -104,7 +111,8 @@ Application Security | Ethical Hacking | CTF Player
 
 [![Repository](https://img.shields.io/badge/VIEW_PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Bittu95233/ir-timeline)
 
-### 04. HoneyApp
+### 04. 📱 HoneyApp
+
 **Android Cybersecurity Honeypot and Monitoring System**
 
 - Android application monitoring.
@@ -118,24 +126,67 @@ Application Security | Ethical Hacking | CTF Player
 
 ## `cat certifications.txt`
 
-- **APIsec University** — Certified API Security Analyst (CASA)
-- **TryHackMe** — Jr Penetration Tester
-- **TryHackMe** — AI Security
-- **TryHackMe** — Cyber Security 101
-- **EC-Council** — Practical Introduction to Cloud Computing
-- **EC-Council** — Dark Web, Anonymity & Cryptocurrency
-- **Forage** — Tata Cybersecurity Analyst
-- **Mastercard** — Security Awareness
+- 🏅 **APIsec University** — Certified API Security Analyst (CASA)
+- 🔐 **TryHackMe** — Jr Penetration Tester
+- 🤖 **TryHackMe** — AI Security
+- 🛡️ **TryHackMe** — Cyber Security 101
+- ☁️ **EC-Council** — Practical Introduction to Cloud Computing
+- 🌐 **EC-Council** — Dark Web, Anonymity & Cryptocurrency
+- 💼 **Forage** — Tata Cybersecurity Analyst
+- 🔒 **Mastercard** — Security Awareness
 
 ---
 
-## `cat ctf_achievements.txt`
+## 🏆 CTF Hall of Fame
 
-| Competition | Achievement |
-|---|---:|
-| CSSCTF – Return of Nexus | 23 / 2066 |
-| SunshineCTF | 13 / 10153 |
-| CTFtime – Team GH0$T$H3LL | Rank 751 |
+<div align="center">
+
+### `./capture_the_flag --achievements`
+
+**BREAK • ANALYZE • EXPLOIT • CAPTURE**
+
+<img src="https://img.shields.io/badge/CTF_PLAYER-00FF41?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+<img src="https://img.shields.io/badge/TEAM-GH0%24T%24H3LL-00E5FF?style=for-the-badge&logo=linux&logoColor=white"/>
+
+</div>
+
+### ⚡ Competition Leaderboard
+
+| 🏴 Competition | 🏅 Achievement |
+|:---|:---:|
+| **Black Hat India 2026 Official CTF** | `#82` |
+| **SunshineCTF** | `#13 / 10153` |
+| **CSSCTF – Return of Nexus** | `#23 / 2066` |
+| **BrunnerCTF** | `#319 / 2065` |
+| **Null Origin CTF 2026** | `Solo Participant` |
+
+### 👥 Team Achievement
+
+<details>
+<summary><b>GH0$T$H3LL — CTFtime Team Profile</b></summary>
+
+- **Team:** GH0$T$H3LL
+- **CTFtime Overall Rank:** `#751`
+- **Points:** `107.149`
+
+</details>
+
+<div align="center">
+
+```text
+┌──────────────────────────────────────────┐
+│           CTF MISSION STATUS              │
+├──────────────────────────────────────────┤
+│  STATUS       : ACTIVE                   │
+│  MODE         : SOLO + TEAM              │
+│  SPECIALITY   : PROBLEM SOLVING           │
+│  NEXT TARGET  : MORE FLAGS               │
+└──────────────────────────────────────────┘
+```
+
+**Every flag captured is another lesson learned.**
+
+</div>
 
 ---
 
@@ -173,12 +224,13 @@ Application Security | Ethical Hacking | CTF Player
 
 ```text
 [ SYSTEM MESSAGE ]
+
 Think like an attacker.
 Investigate like a forensic analyst.
 Defend like a security engineer.
 ```
 
-**"The quieter you become, the more you are able to hear."**
+### "The quieter you become, the more you are able to hear."
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B1F,100:000000&height=100&section=footer"/>
 
